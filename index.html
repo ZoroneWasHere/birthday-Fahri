@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barakallah Fi Umrik,Fahri sumaila! 🎂</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Confetti container -->
+  <div id="confetti-container"></div>
+
+  <!-- Stars background -->
+  <div id="stars"></div>
+
+  <div class="scene">
+    <!-- Birthday text -->
+    <div class="title-wrap">
+      <h1 class="title">Barakallah</h1>
+      <h1 class="title highlight">Fii
+         Umrik, Fahri Sumaila!</h1>
+      <p class="subtitle">🎉 Semoga Panjang Umur & Bahagia Selalu 🎉</p>
+    </div>
+
+    <!-- Cake -->
+    <div class="cake-wrap">
+      <div class="cake">
+        <!-- Candles -->
+        <div class="candles">
+          <div class="candle" data-index="0">
+            <div class="flame-wrap">
+              <div class="flame"></div>
+              <div class="flame inner"></div>
+            </div>
+            <div class="candle-body c1"></div>
+          </div>
+          <div class="candle" data-index="1">
+            <div class="flame-wrap">
+              <div class="flame"></div>
+              <div class="flame inner"></div>
+            </div>
+            <div class="candle-body c2"></div>
+          </div>
+          <div class="candle" data-index="2">
+            <div class="flame-wrap">
+              <div class="flame"></div>
+              <div class="flame inner"></div>
+            </div>
+            <div class="candle-body c3"></div>
+          </div>
+          <div class="candle" data-index="3">
+            <div class="flame-wrap">
+              <div class="flame"></div>
+              <div class="flame inner"></div>
+            </div>
+            <div class="candle-body c4"></div>
+          </div>
+          <div class="candle" data-index="4">
+            <div class="flame-wrap">
+              <div class="flame"></div>
+              <div class="flame inner"></div>
+            </div>
+            <div class="candle-body c5"></div>
+          </div>
+        </div>
+
+        <!-- Cake top -->
+        <div class="cake-top">
+          <div class="frosting-drip"></div>
+          <div class="decoration">
+            <span>🍓</span><span>🌸</span><span>🍓</span>
+          </div>
+        </div>
+
+        <!-- Cake layers -->
+        <div class="cake-layer layer1">
+          <div class="layer-deco"></div>
+        </div>
+        <div class="cake-layer layer2">
+          <div class="layer-deco"></div>
+        </div>
+        <div class="cake-plate"></div>
+      </div>
+    </div>
+
+    <!-- Blow instruction -->
+    <div class="instruction" id="instruction">
+      <div class="mic-icon">🎤</div>
+      <p>Tiup lilin dengan mic / klik lilin!</p>
+      <button class="blow-btn" id="blowBtn">Tiup Semua 💨</button>
+    </div>
+
+    <!-- Wish message -->
+    <div class="wish" id="wish" style="display:none">
+      <div class="wish-inner">
+        <div class="wish-emoji">🎂✨🥳</div>
+        <p>Semua lilin padam!</p>
+        <p class="wish-text">Semoga semua yang kau impikan dapat tercapai di umur yang baru ini</p>
+        <button class="relight-btn" id="relightBtn">Nyalakan Lagi 🕯️</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
